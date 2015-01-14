@@ -1,20 +1,20 @@
 Welcome to the SettlersOfCatan wiki!
 
 Group Members:
-* Paul Soderquist
-* Eric Romrell
-* Michael Frampton
-* Eric Seaman
-* Cannon Collins
+* Paul Soderquist (paulsoderquist3@gmail.com) (801-624-0238)
+* Eric Romrell (emromrell14@gmail.com) (503-679-0157)
+* Michael Frampton (mfram@gmail.com) (610-858-6478)
+* Eric Seaman (eric_ctr_seaman247@yahoo.com) (607-661-0296)
+* Cannon Collins (cannon.j.collins@gmail.com) (480-415-0077)
 
 Phase 0:
 Completed Individually
 
 Phase 1:
-
-
-
-
+Coding Policies:
+* Classes: UpperCamelCase
+* Methods/Variables: lowerCamelCase
+* Opening brackets on new lines
 
 Phase 2:
 
