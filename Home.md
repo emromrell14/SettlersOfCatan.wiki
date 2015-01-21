@@ -17,13 +17,13 @@ Coding Policies:
 * Opening brackets on new lines
 
 TODO:
-Model Classes: Romrell
-Proxy: Seaman
-Facade: Everyone
-Server: 
-Javadocs: Paul, Romrell
-Interface: Romrell
-Poller: 
+Model Classes: Romrell  
+Proxy: Seaman  
+Facade: Everyone  
+Server:   
+Javadocs: Paul, Romrell  
+Interface: Romrell  
+Poller:   
 
 Phase 2:
 
