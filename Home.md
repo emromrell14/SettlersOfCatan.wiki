@@ -16,7 +16,7 @@ Coding Policies:
 * Methods/Variables: lowerCamelCase
 * Opening brackets on new lines
 
-TODO:
+TODO:  
 Model Classes: Romrell  
 Proxy: Seaman  
 Facade: Everyone  
