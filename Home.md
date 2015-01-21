@@ -23,7 +23,10 @@ Facade: Everyone
 Server:   
 Javadocs: Paul, Romrell  
 Interface: Romrell  
-Poller:   
+Poller:    
+Abstraction:  
+JSON (to, from):  
+Handlers:  
 
 Phase 2:
 
