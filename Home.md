@@ -30,8 +30,97 @@ Handlers:
 
 
 Phase 2:
-
-
+client.communication
+* ChatController
+** sendMessage(String message)
+* GameHistoryController
+** Empty
+client.devcards
+* DevCardController
+** startBuyCard()
+** cancelBuyCard()
+** buyCard()
+** startPlayCard()
+** cancelPlayCard()
+** playMonopolyCard(ResourceType resource)
+** playMonumentCard()
+** playRoadBuildCard()
+** playSoldierCard()
+** playYearOfPlentyCard(ResourceType resource1, ResourceType resource2)
+client.discard
+* DicardController
+** increaseAmount(ResourceType resource)
+** decreaseAmount(ResourceType resource)
+** discard()
+client.domestic
+* DomesticTradeController
+** startTrade()
+** decreaseResourceAmount(ResourceType resource)
+** increaseResourceAmount(ResourceType resource)
+** sendTradeOffer()
+** setPlayerToTradeWith(int playerIndex)
+** setResourceToReceive(ResourceType resource)
+** setResourceToSend(ResourceType resource)
+** unsetResource(ResourceType resource)
+** cancelTrade()
+** acceptTrade()
+client.join
+* JoinGameController
+** start()
+** startCreateNewGame()
+** cancelCreateNewGame()
+** createNewGame()
+** startJoinGame(GameInfo game)
+** cancelJoinGame()
+** joinGame(CatanColor color)
+* PlayerWaitingController
+** start()
+** addAI()
+client.login
+* LoginController
+** start()
+** signIn()
+** register()
+client.map
+* MapController
+** canPlaceRoad(EdgeLocation edgeLoc)
+** canPlaceSettlement(VertexLocation vertLoc)
+** canPlaceCity(VertexLocation vertLoc)
+** canPlaceRobber(HexLocation hexLoc)
+** placeRoad(EdgeLocation edgeLoc)
+** placeSettlement(VertexLocation vertLoc)
+** placeCity(VertexLocation vertLoc)
+** placeRobber(HexLocation hexLoc)
+** startMove(PieceType pieceType, boolean isFree, boolean allowDisconnected)
+** cancelMove()
+** playSoldierCard()
+** playRoadBuildingCard()
+** robPlayer(RobPlayerInfo victim)
+client.maritime
+* MaritimeTradeController
+** startTrade()
+** makeTrade()
+** cancelTrade()
+** setGetResource(ResourceType resource)
+** setGiveResource(ResourceType resource)
+** unsetGetValue()
+** unsetGiveValue()
+client.points
+* PointsController
+** EMPTY
+client.resources
+* ResourceBarController
+** buildRoad()
+** buildSettlement()
+** buildCity()
+** buyCard()
+** playCard()
+client.roll
+* RollController
+** rollDice()
+client.turntracker
+* TurnTrackerController
+** endTurn()
 
 
 
