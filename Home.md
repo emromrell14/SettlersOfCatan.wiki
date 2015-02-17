@@ -34,8 +34,9 @@ client.communication
 * ChatController
     * sendMessage(String message)
 * GameHistoryController
-    * Empty  
-client.devcards
+    * Empty
+
+client.devcards  
 * DevCardController
     * startBuyCard()
     * cancelBuyCard()
@@ -47,11 +48,13 @@ client.devcards
     * playRoadBuildCard()
     * playSoldierCard()
     * playYearOfPlentyCard(ResourceType resource1, ResourceType resource2)
-client.discard
+
+client.discard  
 * DicardController
     * increaseAmount(ResourceType resource)
     * decreaseAmount(ResourceType resource)
     * discard()
+
 client.domestic
 * DomesticTradeController
     * startTrade()
@@ -64,6 +67,7 @@ client.domestic
     * unsetResource(ResourceType resource)
     * cancelTrade()
     * acceptTrade()
+
 client.join
 * JoinGameController
     * start()
@@ -76,11 +80,13 @@ client.join
 * PlayerWaitingController
     * start()
     * addAI()
+
 client.login
 * LoginController
     * start()
     * signIn()
     * register()
+
 client.map
 * MapController
     * canPlaceRoad(EdgeLocation edgeLoc)
@@ -106,9 +112,11 @@ client.maritime
     * setGiveResource(ResourceType resource)
     * unsetGetValue()
     * unsetGiveValue()
+
 client.points
 * PointsController
     * EMPTY
+
 client.resources
 * ResourceBarController
     * buildRoad()
@@ -116,9 +124,11 @@ client.resources
     * buildCity()
     * buyCard()
     * playCard()
+
 client.roll
 * RollController
     * rollDice()
+
 client.turntracker
 * TurnTrackerController
     * endTurn()
