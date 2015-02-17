@@ -1,6 +1,6 @@
 Welcome to the SettlersOfCatan wiki!
 
-Group Members:
+****Group Members:
 * Paul Soderquist (paulsoderquist3@gmail.com) (801-624-0238)
 * Eric Romrell (emromrell14@gmail.com) (503-679-0157)
 * Michael Frampton (mframp@gmail.com) (610-858-6478)
@@ -129,7 +129,7 @@ client.roll
 * RollController
     * rollDice()
 
-client.turntracker
+**client.turntracker**
 * TurnTrackerController
     * endTurn()
 
