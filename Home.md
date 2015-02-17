@@ -29,13 +29,13 @@ JSON (to, from):
 Handlers:  
 
 
-Phase 2:
-### client.communication
+Phase 2:  
+client.communication
 * ChatController
     * sendMessage(String message)
 * GameHistoryController
-    * Empty
-### client.devcards
+    * Empty  
+client.devcards
 * DevCardController
     * startBuyCard()
     * cancelBuyCard()
