@@ -54,7 +54,7 @@ client.discard
 ** discard()
 client.domestic
 * DomesticTradeController
-** startTrade()
+    * startTrade()
 ** decreaseResourceAmount(ResourceType resource)
 ** increaseResourceAmount(ResourceType resource)
 ** sendTradeOffer()
