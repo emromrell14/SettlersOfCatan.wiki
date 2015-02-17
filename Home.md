@@ -96,6 +96,7 @@ client.map
     * playSoldierCard()
     * playRoadBuildingCard()
     * robPlayer(RobPlayerInfo victim)
+
 client.maritime
 * MaritimeTradeController
     * startTrade()
