@@ -1,6 +1,6 @@
 Welcome to the SettlersOfCatan wiki!
 
-****Group Members:
+**Group Members**:
 * Paul Soderquist (paulsoderquist3@gmail.com) (801-624-0238)
 * Eric Romrell (emromrell14@gmail.com) (503-679-0157)
 * Michael Frampton (mframp@gmail.com) (610-858-6478)
@@ -30,13 +30,13 @@ Handlers:
 
 
 Phase 2:  
-client.communication
+**client.communication**
 * ChatController
     * sendMessage(String message)
 * GameHistoryController
     * Empty
 
-client.devcards  
+**client.devcards**
 * DevCardController
     * startBuyCard()
     * cancelBuyCard()
@@ -49,13 +49,13 @@ client.devcards
     * playSoldierCard()
     * playYearOfPlentyCard(ResourceType resource1, ResourceType resource2)
 
-client.discard  
+**client.discard**
 * DicardController
     * increaseAmount(ResourceType resource)
     * decreaseAmount(ResourceType resource)
     * discard()
 
-client.domestic
+**client.domestic**
 * DomesticTradeController
     * startTrade()
     * decreaseResourceAmount(ResourceType resource)
@@ -68,7 +68,7 @@ client.domestic
     * cancelTrade()
     * acceptTrade()
 
-client.join
+**client.join**
 * JoinGameController
     * start()
     * startCreateNewGame()
@@ -81,13 +81,13 @@ client.join
     * start()
     * addAI()
 
-client.login
+**client.login**
 * LoginController
     * start()
     * signIn()
     * register()
 
-client.map
+**client.map**
 * MapController
     * canPlaceRoad(EdgeLocation edgeLoc)
     * canPlaceSettlement(VertexLocation vertLoc)
@@ -103,7 +103,7 @@ client.map
     * playRoadBuildingCard()
     * robPlayer(RobPlayerInfo victim)
 
-client.maritime
+**client.maritime**
 * MaritimeTradeController
     * startTrade()
     * makeTrade()
@@ -113,11 +113,11 @@ client.maritime
     * unsetGetValue()
     * unsetGiveValue()
 
-client.points
+**client.points**
 * PointsController
     * EMPTY
 
-client.resources
+**client.resources**
 * ResourceBarController
     * buildRoad()
     * buildSettlement()
@@ -125,7 +125,7 @@ client.resources
     * buyCard()
     * playCard()
 
-client.roll
+**client.roll**
 * RollController
     * rollDice()
 
