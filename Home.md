@@ -30,12 +30,12 @@ Handlers:
 
 
 Phase 2:
-client.communication
+### client.communication
 * ChatController
     * sendMessage(String message)
 * GameHistoryController
     * Empty
-client.devcards
+### client.devcards
 * DevCardController
     * startBuyCard()
     * cancelBuyCard()
