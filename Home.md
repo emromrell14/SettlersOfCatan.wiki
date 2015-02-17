@@ -68,7 +68,7 @@ Phase 2:
     * cancelTrade()
     * acceptTrade()
 
-**client.join**
+**client.join (mframp)** 
 * JoinGameController
     * start()
     * startCreateNewGame()
