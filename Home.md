@@ -81,7 +81,7 @@ Phase 2:
     * start()
     * addAI()
 
-**client.login**
+**client.login**-ERIC SEAMAN
 * LoginController
     * start()
     * signIn()
