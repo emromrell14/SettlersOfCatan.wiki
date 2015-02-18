@@ -50,7 +50,7 @@ Phase 2:
     * playYearOfPlentyCard(ResourceType resource1, ResourceType resource2)
 
 **client.discard**
-* DicardController
+* DiscardController
     * increaseAmount(ResourceType resource)
     * decreaseAmount(ResourceType resource)
     * discard()
@@ -129,7 +129,7 @@ Phase 2:
 * RollController
     * rollDice()
 
-**client.turntracker**
+**client.turntracker - Eric Seaman**
 * TurnTrackerController
     * endTurn()
 
