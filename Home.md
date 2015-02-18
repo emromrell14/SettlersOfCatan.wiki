@@ -37,7 +37,7 @@ Phase 2:
     * Empty
 
 **client.devcards**
-* DevCardController
+* DevCardController - Cannon
     * startBuyCard()
     * cancelBuyCard()
     * buyCard()
