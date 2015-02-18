@@ -37,7 +37,7 @@ Phase 2:
     * Empty
 
 **client.devcards**
-* DevCardController - Cannon
+* DevCardController
     * startBuyCard()
     * cancelBuyCard()
     * buyCard()
@@ -118,7 +118,7 @@ Phase 2:
     * EMPTY
 
 **client.resources**
-* ResourceBarController
+* ResourceBarController - Cannon
     * buildRoad()
     * buildSettlement()
     * buildCity()
