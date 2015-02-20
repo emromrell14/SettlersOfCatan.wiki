@@ -37,7 +37,7 @@ Phase 2:
     * initFromModel()
 
 **client.devcards**
-* DevCardController
+* DevCardController - Done
     * startBuyCard()
     * cancelBuyCard()
     * buyCard()
@@ -69,7 +69,7 @@ Phase 2:
     * acceptTrade()
 
 **client.join (mframp)** 
-* JoinGameController
+* JoinGameController - Mike
     * start()
     * startCreateNewGame()
     * cancelCreateNewGame()
@@ -88,7 +88,7 @@ Phase 2:
     * register()
 
 **client.map**
-* MapController
+* MapController - Paul/Eric
     * canPlaceRoad(EdgeLocation edgeLoc)
     * canPlaceSettlement(VertexLocation vertLoc)
     * canPlaceCity(VertexLocation vertLoc)
@@ -118,7 +118,7 @@ Phase 2:
     * initFromModel()
 
 **client.resources**
-* ResourceBarController - Cannon
+* ResourceBarController - Cannon/Paul
     * buildRoad()
     * buildSettlement()
     * buildCity()
