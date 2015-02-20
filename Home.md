@@ -113,7 +113,7 @@ Phase 2:
     * unsetGetValue()
     * unsetGiveValue()
 
-**client.points**
+**client.points - ERIC SEAMAN**
 * PointsController
     * initFromModel()
 
