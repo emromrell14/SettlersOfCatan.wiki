@@ -115,7 +115,7 @@ Phase 2:
 
 **client.points**
 * PointsController
-    * EMPTY
+    * initFromModel()
 
 **client.resources**
 * ResourceBarController - Cannon
