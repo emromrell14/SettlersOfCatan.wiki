@@ -34,7 +34,7 @@ Phase 2:
 * ChatController
     * sendMessage(String message)
 * GameHistoryController
-    * Empty
+    * initFromModel()
 
 **client.devcards**
 * DevCardController
