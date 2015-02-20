@@ -126,7 +126,7 @@ Phase 2:
     * playCard()
 
 **client.roll**
-* RollController
+* RollController - Eric R.
     * rollDice()
 
 **client.turntracker - Eric Seaman**
