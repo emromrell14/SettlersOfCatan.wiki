@@ -30,7 +30,7 @@ Handlers:
 
 
 Phase 2:  
-**client.communication**
+**client.communication - ERIC SEAMAN**
 * ChatController
     * sendMessage(String message)
 * GameHistoryController
