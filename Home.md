@@ -50,7 +50,7 @@ Phase 2:
     * playYearOfPlentyCard(ResourceType resource1, ResourceType resource2)
 
 **client.discard**
-* DiscardController
+* DiscardController - Cannon
     * increaseAmount(ResourceType resource)
     * decreaseAmount(ResourceType resource)
     * discard()
