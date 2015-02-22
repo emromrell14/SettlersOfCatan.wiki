@@ -103,7 +103,7 @@ Phase 2:
     * playRoadBuildingCard()
     * robPlayer(RobPlayerInfo victim)
 
-**client.maritime**
+**client.maritime - ERIC SEAMAN**
 * MaritimeTradeController
     * startTrade()
     * makeTrade()
