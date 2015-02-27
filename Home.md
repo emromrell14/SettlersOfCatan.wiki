@@ -88,7 +88,7 @@ Phase 2:
     * register()
 
 **client.map**
-* MapController - Paul/Eric
+* MapController - Paul/Mike
     * canPlaceRoad(EdgeLocation edgeLoc)
     * canPlaceSettlement(VertexLocation vertLoc)
     * canPlaceCity(VertexLocation vertLoc)
@@ -103,7 +103,7 @@ Phase 2:
     * playRoadBuildingCard()
     * robPlayer(RobPlayerInfo victim)
 
-**client.maritime - ERIC SEAMAN**
+**client.maritime - Cannon/mike**
 * MaritimeTradeController
     * startTrade()
     * makeTrade()
@@ -129,7 +129,7 @@ Phase 2:
 * RollController - Eric R.
     * rollDice()
 
-**client.turntracker - Eric Seaman**
+**client.turntracker - Eric Seaman, but he admits he has forgotten the code**
 * TurnTrackerController
     * endTurn()
 
