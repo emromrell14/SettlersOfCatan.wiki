@@ -38,8 +38,9 @@ Handlers:
 4. Computers freeze game after setup round  
 5. discard cards  
 6. update resource bar values(DONE)  
-7. Place robber  
+7. Place robber(DONE)  
 8. Where is the controller for the bottom left window that shows all players' points?  
+9. Robbing  
 
 **client.communication - ERIC SEAMAN**
 * ChatController
