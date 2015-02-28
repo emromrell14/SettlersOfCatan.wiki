@@ -131,6 +131,30 @@ public class ResourceBarController extends Controller implements IResourceBarCon
 		// TODO Auto-generated method stub
 		if(master.hasJoinedGame)
 		{
+			Status status = master.getCurrentModel().turnTracker().status();
+			switch(status)
+			{
+			case ROBBING:
+				state = new RobbingState();
+				break;
+			case PLAYING:
+				state = new PlayingState();
+				break;
+			case DISCARDING:
+				state = new DiscardingState();
+				break;
+			case ROLLING:
+				state = new RollingState();
+				break;
+			case FIRSTROUND:
+				state = new SetupState();
+				break;
+			case SECONDROUND:
+				state = new SetupState();
+				break;
+			default:
+				System.out.println("ResourceBarController update() should never get here.");
+			}
 			// THIS IS FOR ROUNDS 1 AND 2------------------
 			if (state.isPlayingFree())
 			{
@@ -164,30 +188,6 @@ public class ResourceBarController extends Controller implements IResourceBarCon
 			}
 			//---------------------------------------------
 			
-			Status status = master.getCurrentModel().turnTracker().status();
-			switch(status)
-			{
-			case ROBBING:
-				state = new RobbingState();
-				break;
-			case PLAYING:
-				state = new PlayingState();
-				break;
-			case DISCARDING:
-				state = new DiscardingState();
-				break;
-			case ROLLING:
-				state = new RollingState();
-				break;
-			case FIRSTROUND:
-				state = new SetupState();
-				break;
-			case SECONDROUND:
-				state = new SetupState();
-				break;
-			default:
-				System.out.println("ResourceBarController update() should never get here.");
-			}
 			
 			// SETTING BUILD BUTTONS ENABLED OR NOT, DEPENDING ON IF PLAYER CAN AFFORD THEM
 			if (state.canAffordRoad())
