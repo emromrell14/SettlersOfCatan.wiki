@@ -1,0 +1,156 @@
+Welcome to the SettlersOfCatan wiki!
+
+**Group Members**:
+* Paul Soderquist (paulsoderquist3@gmail.com) (801-624-0238)
+* Eric Romrell (emromrell14@gmail.com) (503-679-0157)
+* Michael Frampton (mframp@gmail.com) (610-858-6478)
+* Eric Seaman (eric_ctr_seaman247@yahoo.com) (607-661-0296)
+* Cannon Collins (cannon.j.collins@gmail.com) (480-415-0077)
+
+## **Phase 0:**
+Completed Individually
+
+## **Phase 1:**
+Coding Policies:
+* Classes: UpperCamelCase
+* Methods/Variables: lowerCamelCase
+* Opening brackets on new lines
+
+TODO:  
+Model Classes: Romrell  
+Proxy: Seaman  
+Facade: Everyone  
+Server:   
+Javadocs: Paul, Romrell  
+Interface: Romrell  
+Poller:    
+Abstraction:  
+JSON (to, from):  
+Handlers:  
+
+
+## **Phase 2:**  
+
+**TO DO as of 12pm 28 Feb:**  
+1. Place settlement on top of other peoples settlements(DONE)  
+2. Place road next to existing roads  
+3. Points controller not working(DONE)  
+4. Computers freeze game after setup round  
+5. discard cards  
+6. update resource bar values(DONE)  
+7. Place robber(DONE)  
+8. Where is the controller for the bottom left window that shows all players' points?  
+9. Robbing  
+
+**client.communication - ERIC SEAMAN**
+* ChatController
+    * sendMessage(String message)
+* GameHistoryController
+    * initFromModel()
+
+**client.devcards**
+* DevCardController - Done
+    * startBuyCard()
+    * cancelBuyCard()
+    * buyCard()
+    * startPlayCard()
+    * cancelPlayCard()
+    * playMonopolyCard(ResourceType resource)
+    * playMonumentCard()
+    * playRoadBuildCard()
+    * playSoldierCard()
+    * playYearOfPlentyCard(ResourceType resource1, ResourceType resource2)
+
+**client.discard**
+* DiscardController - Cannon
+    * increaseAmount(ResourceType resource)
+    * decreaseAmount(ResourceType resource)
+    * discard()
+
+**client.domestic**
+* DomesticTradeController
+    * startTrade()
+    * decreaseResourceAmount(ResourceType resource)
+    * increaseResourceAmount(ResourceType resource)
+    * sendTradeOffer()
+    * setPlayerToTradeWith(int playerIndex)
+    * setResourceToReceive(ResourceType resource)
+    * setResourceToSend(ResourceType resource)
+    * unsetResource(ResourceType resource)
+    * cancelTrade()
+    * acceptTrade()
+
+**client.join (mframp)** 
+* JoinGameController - Mike
+    * start()
+    * startCreateNewGame()
+    * cancelCreateNewGame()
+    * createNewGame()
+    * startJoinGame(GameInfo game)
+    * cancelJoinGame()
+    * joinGame(CatanColor color)
+* PlayerWaitingController
+    * start()
+    * addAI()
+
+**client.login**-ERIC SEAMAN
+* LoginController
+    * start()
+    * signIn()
+    * register()
+
+**client.map**
+* MapController - Paul/Mike
+    * canPlaceRoad(EdgeLocation edgeLoc)
+    * canPlaceSettlement(VertexLocation vertLoc)
+    * canPlaceCity(VertexLocation vertLoc)
+    * canPlaceRobber(HexLocation hexLoc)
+    * placeRoad(EdgeLocation edgeLoc)
+    * placeSettlement(VertexLocation vertLoc)
+    * placeCity(VertexLocation vertLoc)
+    * placeRobber(HexLocation hexLoc)
+    * startMove(PieceType pieceType, boolean isFree, boolean allowDisconnected)
+    * cancelMove()
+    * playSoldierCard()
+    * playRoadBuildingCard()
+    * robPlayer(RobPlayerInfo victim)
+
+**client.maritime - Cannon/mike**
+* MaritimeTradeController
+    * startTrade()
+    * makeTrade()
+    * cancelTrade()
+    * setGetResource(ResourceType resource)
+    * setGiveResource(ResourceType resource)
+    * unsetGetValue()
+    * unsetGiveValue()
+
+**client.points - ERIC SEAMAN**
+* PointsController
+    * initFromModel()
+
+**client.resources**
+* ResourceBarController - Cannon/Paul
+    * buildRoad()
+    * buildSettlement()
+    * buildCity()
+    * buyCard()
+    * playCard()
+
+**client.roll**
+* RollController - Eric R.
+    * rollDice()
+
+**client.turntracker - Eric Seaman, but he admits he has forgotten the code**
+* TurnTrackerController
+    * endTurn()
+
+
+
+Phase 3:
+
+
+
+
+
+Phase 4:
