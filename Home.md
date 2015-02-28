@@ -7,10 +7,10 @@ Welcome to the SettlersOfCatan wiki!
 * Eric Seaman (eric_ctr_seaman247@yahoo.com) (607-661-0296)
 * Cannon Collins (cannon.j.collins@gmail.com) (480-415-0077)
 
-Phase 0:
+**## Phase 0:**
 Completed Individually
 
-Phase 1:
+**## Phase 1:**
 Coding Policies:
 * Classes: UpperCamelCase
 * Methods/Variables: lowerCamelCase
@@ -29,7 +29,7 @@ JSON (to, from):
 Handlers:  
 
 
-Phase 2:  
+**## Phase 2:**  
 
 **TO DO as of 12pm 28 Feb:**  
 1. Place settlement on top of other peoples settlements  
