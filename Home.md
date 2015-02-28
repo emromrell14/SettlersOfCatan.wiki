@@ -34,11 +34,12 @@ Phase 2:
 **TO DO as of 12pm 28 Feb:**  
 1. Place settlement on top of other peoples settlements
 2. Place road next to existing roads
-3. Points controller not working
+3. Points controller not working(done)
 4. Computers freeze game after setup round
 5. discard cards
 6. update resource bar values
 7. Place robber
+8. Where is the controller for the bottom left window that shows all players' points?
 
 **client.communication - ERIC SEAMAN**
 * ChatController
