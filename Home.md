@@ -32,7 +32,7 @@ Handlers:
 ## **Phase 2:**  
 
 **TO DO as of 12pm 28 Feb:**  
-1. Place settlement on top of other peoples settlements(DONE)
+1. Place settlement on top of other peoples settlements(DONE)  
 2. Place road next to existing roads  
 3. Points controller not working(DONE)  
 4. Computers freeze game after setup round  
