@@ -44,7 +44,8 @@ Handlers:
 10. When a player registers with the server they can't join a game until the next time the client is run  
 11. Build settlement not working when it's not the setup phase  
 12. Robbing after discarding not working  
-13. Build city isn't replacing a settlement, it just paints over it, it also doesn't decrease your resources
+13. Build city isn't replacing a settlement, it just paints over it, it also doesn't decrease your resources  
+14. DevCard module doesn't show what dev cards you have or how many
 
 **client.communication - ERIC SEAMAN**
 * ChatController
