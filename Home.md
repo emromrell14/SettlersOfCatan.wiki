@@ -50,7 +50,7 @@ Handlers:
 16. Victory points in bottom left are rewriting over previous numbers, not replacing them.  
 17. Largest Army/Longest Road don't show up immediately when you receive it  
 18. It sometimes rolls twice in a row  
-19. After winning, redirect to game hub
+19. After winning, redirect to game hub  
 20. If playing with multiple clients, any client can click end turn  
 21. Playing with multiple clients, domestic trade doesn't actually trade resources   
 
