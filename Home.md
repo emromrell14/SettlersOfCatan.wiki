@@ -58,6 +58,7 @@ Handlers:
 24. **Not sure its a bug** - can build 2 roads even if all roads are spent in inventory  (**Done**)  
 25. Possibly freezes turn when buying dev card and no devcards left.  
 26. On second maritime trade the bottom resource bar needs to get reset.(**done**)
+27. Gamehub does not update dynamically.
 
 **Errors To Check on Other Team:**  
 1. Check for over 10 victory points  
