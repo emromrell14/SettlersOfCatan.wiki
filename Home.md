@@ -51,7 +51,7 @@ Handlers:
 17. Largest Army/Longest Road don't show up immediately when you receive it  
 18. It sometimes rolls twice in a row  
 
-Errors To Check on Other Team:
+**Errors To Check on Other Team:**  
 1. Check for over 10 victory points  
 2. Everything to do with direction (robbing, building, ports, canBuilds, etc)  
 3. Maritime trade with a port  
