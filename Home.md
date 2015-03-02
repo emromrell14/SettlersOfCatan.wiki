@@ -53,6 +53,7 @@ Handlers:
 19. After winning, redirect to game hub  
 20. If playing with multiple clients, any client can click end turn  
 21. Playing with multiple clients, domestic trade doesn't actually trade resources   
+22. Playing with multiple clients, forced to discard even though I don't have more than 7 cards  
 
 **Errors To Check on Other Team:**  
 1. Check for over 10 victory points  
