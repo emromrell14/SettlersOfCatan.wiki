@@ -45,7 +45,7 @@ Handlers:
 11. Build settlement not working when it's not the setup phase  
 12. Robbing after discarding not working and after playSoldierCard  
 13. Build city isn't replacing a settlement, it just paints over it, it also doesn't decrease your resources  
-14. DevCard module doesn't show what dev cards you have or how many  
+14. DevCard module doesn't show what dev cards you have or how many(Eric S.)  
 15. Maritime trade that isn't 4:1 ratio
 
 
