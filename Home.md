@@ -52,17 +52,17 @@ Handlers:
 18. It sometimes rolls twice in a row  
 
 Errors To Check on Other Team:
-1. Check for over 10 victory points
-2. Everything to do with direction (robbing, building, ports, canBuilds, etc)
-3. Maritime trade with a port
-4. Largest Army/Longest Road
-5. Create game, cancel, join another game
-6. Place settlements on other people's settlements
-7. Everything to do with arrows (incrementing and decrementing)
-8. Resetting to "none" in maritime trade resets values
-9. Test Play Soldier (increment soldier count)
-10. Victory Points in bottom left corner
-11. Playing dev cards should remove them
+1. Check for over 10 victory points  
+2. Everything to do with direction (robbing, building, ports, canBuilds, etc)  
+3. Maritime trade with a port  
+4. Largest Army/Longest Road  
+5. Create game, cancel, join another game  
+6. Place settlements on other people's settlements  
+7. Everything to do with arrows (incrementing and decrementing)  
+8. Resetting to "none" in maritime trade resets values  
+9. Test Play Soldier (increment soldier count)  
+10. Victory Points in bottom left corner  
+11. Playing dev cards should remove them  
 
 
 
