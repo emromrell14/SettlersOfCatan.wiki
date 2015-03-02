@@ -57,12 +57,13 @@ Handlers:
 23. When placing the robber on location with no settlements, freezes gameplay.  
 24. **Not sure its a bug** - can build 2 roads even if all roads are spent in inventory(**done**)  
 25. Possibly freezes turn when buying dev card and no devcards left.  
+26. On second maritime trade the bottom resource bar needs to get reset.
 
 **Errors To Check on Other Team:**  
 1. Check for over 10 victory points  
 2. Everything to do with direction (robbing, building, ports, canBuilds, etc)  
 3. Maritime trade with a port  
-4. Largest Army/Longest Road (does it draw in the bottom left as well?)  
+4. Largest Army/Longest Road (does it draw in the bottom left as well?)   (**done**)
 5. Create game, cancel, join another game  
 6. Place settlements on other people's settlements  
 7. Everything to do with arrows (incrementing and decrementing)  
