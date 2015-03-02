@@ -37,7 +37,7 @@ Handlers:
 3. Points controller not working(**DONE**)  
 4. Computers freeze game after setup round(**think it's done**)  
 5. discard cards(**done**)  
-6. update resource bar values(****DONE****)  
+6. update resource bar values(**DONE**)  
 7. Place robber(**DONE**)  
 8. Where is the controller for the bottom left window that shows all players' points?(**done**)  
 9. get robbing victims sometimes wrong(**done I think**)  
