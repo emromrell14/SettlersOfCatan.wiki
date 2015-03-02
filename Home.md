@@ -41,9 +41,9 @@ Handlers:
 7. Place robber(DONE)  
 8. Where is the controller for the bottom left window that shows all players' points?(done)  
 9. Robbing(think its done)  
-10. When a player registers with the server they can't join a game until the next time the client is run  
+10. When a player registers with the server they can't join a game until the next time the client is run(done)  
 11. Build settlement not working when it's not the setup phase(think it's done)  
-12. Robbing after discarding not working and after playSoldierCard  
+12. Robbing after discarding not working  
 13. Build city isn't replacing a settlement, it just paints over it, it also doesn't decrease your resources  
 14. DevCard module doesn't show what dev cards you have or how many(think it's done)  
 15. Maritime trade that isn't 4:1 ratio
