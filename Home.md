@@ -50,6 +50,7 @@ Handlers:
 16. Victory points in bottom left are rewriting over previous numbers, not replacing them.  
 17. Largest Army/Longest Road don't show up immediately when you receive it  
 18. It sometimes rolls twice in a row  
+19. After winning, redirect to game hub  
 
 **Errors To Check on Other Team:**  
 1. Check for over 10 victory points  
