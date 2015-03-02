@@ -40,7 +40,7 @@ Handlers:
 6. update resource bar values(DONE)  
 7. Place robber(DONE)  
 8. Where is the controller for the bottom left window that shows all players' points?(done)  
-9. get robbing victims sometimes wrong  
+9. get robbing victims sometimes wrong(done I think)  
 10. When a player registers with the server they can't join a game until the next time the client is run(done)  
 11. Build settlement not working when it's not the setup phase(think it's done)  
 12. Robbing after discarding not working  
