@@ -47,12 +47,12 @@ Handlers:
 13. Build city isn't replacing a settlement, it just paints over it, it also doesn't decrease your resources(**done**)  
 14. DevCard module doesn't show what dev cards you have or how many(**think it's done**)  
 15. Maritime trade that isn't 4:1 ratio  (**Done**)
-16. Victory points in bottom left are rewriting over previous numbers, not replacing them. (**Done**) 
+16. Victory points in bottom left are rewriting over previous numbers, not replacing them. (**Done**)  
 17. Largest Army/Longest Road don't show up immediately when you receive it  
-18. It sometimes rolls twice in a row 
+18. It sometimes rolls twice in a row  
 19. After winning, redirect to game hub  
 20. If playing with multiple clients, any client can click end turn  
-21. Playing with multiple clients, domestic trade doesn't actually trade resources   
+21. Playing with multiple clients, domestic trade doesn't actually trade resources  
 22. Playing with multiple clients, forced to discard even though I don't have more than 7 cards  
 23. When placing the robber on location with no settlements, freezes gameplay.  
 24. **Not sure its a bug** - can build 2 roads even if all roads are spent in inventory  
