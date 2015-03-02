@@ -54,8 +54,8 @@ Handlers:
 20. If playing with multiple clients, any client can click end turn  
 21. Playing with multiple clients, domestic trade doesn't actually trade resources  
 22. Playing with multiple clients, forced to discard even though I don't have more than 7 cards  
-23. When placing the robber on location with no settlements, freezes gameplay.  **(Done)**  
-24. **Not sure its a bug** - can build 2 roads even if all roads are spent in inventory
+23. When placing the robber on location with no settlements, freezes gameplay.  (**Done**)  
+24. **Not sure its a bug** - can build 2 roads even if all roads are spent in inventory  (**Done**)  
 25. Possibly freezes turn when buying dev card and no devcards left.  
 26. On second maritime trade the bottom resource bar needs to get reset.(**done**)
 
