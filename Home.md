@@ -39,7 +39,7 @@ Handlers:
 5. discard cards(done?)  
 6. update resource bar values(DONE)  
 7. Place robber(DONE)  
-8. Where is the controller for the bottom left window that shows all players' points?  
+8. Where is the controller for the bottom left window that shows all players' points?(done)  
 9. Robbing(think its done)  
 10. When a player registers with the server they can't join a game until the next time the client is run  
 11. Build settlement not working when it's not the setup phase(think it's done)  
