@@ -47,6 +47,7 @@ Handlers:
 13. Build city isn't replacing a settlement, it just paints over it, it also doesn't decrease your resources(done)  
 14. DevCard module doesn't show what dev cards you have or how many(think it's done)  
 15. Maritime trade that isn't 4:1 ratio
+16. Victory points in bottom left are rewriting over previous numbers, not replacing them
 
 
 **client.communication - ERIC SEAMAN**
