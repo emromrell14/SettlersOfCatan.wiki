@@ -48,7 +48,8 @@ Handlers:
 14. DevCard module doesn't show what dev cards you have or how many(think it's done)  
 15. Maritime trade that isn't 4:1 ratio  
 16. Victory points in bottom left are rewriting over previous numbers, not replacing them.  
-17. Largest Army/Longest Road don't show up immediately when you receive it
+17. Largest Army/Longest Road don't show up immediately when you receive it  
+18. It sometimes rolls twice in a row  
 
 
 **client.communication - ERIC SEAMAN**
