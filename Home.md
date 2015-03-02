@@ -56,7 +56,7 @@ Handlers:
 1. Check for over 10 victory points  
 2. Everything to do with direction (robbing, building, ports, canBuilds, etc)  
 3. Maritime trade with a port  
-4. Largest Army/Longest Road  
+4. Largest Army/Longest Road (does it draw in the bottom left as well?)  
 5. Create game, cancel, join another game  
 6. Place settlements on other people's settlements  
 7. Everything to do with arrows (incrementing and decrementing)  
@@ -64,6 +64,8 @@ Handlers:
 9. Test Play Soldier (increment soldier count)  
 10. Victory Points in bottom left corner  
 11. Playing dev cards should remove them  
+12. Try building on top of another player's road/building
+13. Maritime Trade not resetting on cancel/trade
 
 
 
