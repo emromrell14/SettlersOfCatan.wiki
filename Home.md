@@ -51,7 +51,7 @@ Handlers:
 17. Largest Army/Longest Road don't show up immediately when you receive it  (**Done**)  
 18. It sometimes rolls twice in a row  
 19. After winning, redirect to game hub  
-20. If playing with multiple clients, any client can click end turn (**Being Done by Paul**)  
+20. If playing with multiple clients, any client can click end turn (**Done**)  
 21. Playing with multiple clients, domestic trade doesn't actually trade resources  
 22. Playing with multiple clients, forced to discard even though I don't have more than 7 cards  
 23. When placing the robber on location with no settlements, freezes gameplay.  (**Done**)  
