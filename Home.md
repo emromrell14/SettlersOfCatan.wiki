@@ -78,6 +78,7 @@ Handlers:
 13. Maritime Trade not resetting on cancel/trade
 14. Quit a game in the middle of an Accept/Decline trade, then reopen the games and see whats up!  
 15. Play dev card, quit before ending turn, rejoin game and you can play another dev card  
+16. Double click (quickly) on the maritime lets you get two of a resource  
 
 
 
