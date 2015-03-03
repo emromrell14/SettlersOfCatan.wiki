@@ -59,7 +59,7 @@ Handlers:
 25. Possibly freezes turn when buying dev card and no devcards left (**TAs said don't worry about it**).  
 26. On second maritime trade the bottom resource bar needs to get reset.(**done**)  
 27. Gamehub does not update dynamically.  
-28. Longest road doesn't go to player who wins it from other player  
+28. Longest road doesn't go to player who wins it from other player  (**Fixed**)
 
 
 **Errors To Check on Other Team:**  
