@@ -53,7 +53,7 @@ Handlers:
 19. After winning, redirect to game hub  
 20. If playing with multiple clients, any client can click end turn (**Done**)  
 21. Playing with multiple clients, domestic trade doesn't actually trade resources  
-22. Playing with multiple clients, forced to discard even though I don't have more than 7 cards  
+22. Playing with multiple clients, forced to discard even though I don't have more than 7 cards (**Done**)  
 23. When placing the robber on location with no settlements, freezes gameplay.  (**Done**)  
 24. **Not sure its a bug** - can build 2 roads even if all roads are spent in inventory  (**Done**)  
 25. Possibly freezes turn when buying dev card and no devcards left (**TAs said don't worry about it**).  
