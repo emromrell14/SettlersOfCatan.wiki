@@ -74,6 +74,7 @@ Handlers:
 11. Playing dev cards should remove them  
 12. Try building on top of another player's road/building
 13. Maritime Trade not resetting on cancel/trade
+14. Quit a game in the middle of an Accept/Decline trade, then reopen the games and see whats up!
 
 
 
