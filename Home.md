@@ -63,22 +63,22 @@ Handlers:
 
 
 **Errors To Check on Other Team:**  
-1. Check for over 10 victory points  
+1. Check for over 10 victory points (**done**)  
 2. Everything to do with direction (robbing, building, ports, canBuilds, etc)  
 3. Maritime trade with a port  
 4. Largest Army/Longest Road (does it draw in the bottom left as well?) (**done**)  
-5. Create game, cancel, join another game  
-6. Place settlements on other people's settlements  
-7. Everything to do with arrows (incrementing and decrementing)  
-8. Resetting to "none" in maritime trade resets values  
-9. Test Play Soldier (increment soldier count)  
-10. Victory Points in bottom left corner  
-11. Playing dev cards should remove them  
-12. Try building on top of another player's road/building  
-13. Maritime Trade not resetting on cancel/trade  
-14. Quit a game in the middle of an Accept/Decline trade, then reopen the games and see whats up!  
-15. Play dev card, quit before ending turn, rejoin game and you can play another dev card  
-16. Double click (quickly) on the maritime lets you get two of a resource  
+5. Create game, cancel, join another game (**done**)  
+6. Place settlements on other people's settlements (**done**)  
+7. Everything to do with arrows (incrementing and decrementing) (**done**)  
+8. Resetting to "none" in maritime trade resets values (**done**)  
+9. Test Play Soldier (increment soldier count) (**done**)  
+10. Victory Points in bottom left corner (**done**)  
+11. Playing dev cards should remove them (**done**)   
+12. Try building on top of another player's road/building (**done**)  
+13. Maritime Trade not resetting on cancel/trade (**done**)  
+14. Quit a game in the middle of an Accept/Decline trade, then reopen the games and see whats up! (**done**)  
+15. Play dev card, quit before ending turn, rejoin game and you can play another dev card (**done**)  
+16. Double click (quickly) on the maritime lets you get two of a resource (**done**)  
 
 
 
