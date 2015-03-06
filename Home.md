@@ -80,15 +80,15 @@ Handlers:
 15. Play dev card, quit before ending turn, rejoin game and you can play another dev card (**done**)  
 16. Double click (quickly) on the maritime lets you get two of a resource (**done**)  
 
-**Errors to fix:**
+**Errors to fix:**  
 1. Shows join modal after game is joined  
 2. Clicking on OK when you win a game doesn't do anything  
 3. I can send a trade offer without offering resources  
 4. No waiting screen for when others are discarding a card  
 5. Send and receive for trade are backwards  
-6. I can multiply obtain unlimited resources with domestic trade
-7. Unable to play Road Building with only one road left
-8. Map doesn't draw after manual command load
+6. I can multiply obtain unlimited resources with domestic trade  
+7. Unable to play Road Building with only one road left  
+8. Map doesn't draw after manual command load  
 
 
 
