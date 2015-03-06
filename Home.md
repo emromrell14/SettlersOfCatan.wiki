@@ -87,7 +87,7 @@ Handlers:
 4. No waiting screen for when others are discarding a card  
 5. Send and receive for trade are backwards  
 6. I can multiply obtain unlimited resources with domestic trade  
-7. Unable to play Road Building with only one road left (**found error. Need to chat with team**)  
+7. Unable to play Road Building with only one road left (**found error. Need to chat with team L:585 C:Player**)  
 8. Map doesn't draw after manual command load  
 
 9. Resources aren't allocated correctly at the beginning of the game...  
