@@ -82,12 +82,12 @@ Handlers:
 
 **Errors to fix:**  
 1. Shows join modal after game is joined  
-2. Clicking on OK when you win a game doesn't do anything  
+2. Clicking on OK when you win a game doesn't do anything (**not an error**)  
 3. I can send a trade offer without offering resources  
 4. No waiting screen for when others are discarding a card  
 5. Send and receive for trade are backwards  
 6. I can multiply obtain unlimited resources with domestic trade  
-7. Unable to play Road Building with only one road left  
+7. Unable to play Road Building with only one road left (**found error. Need to chat with team**)  
 8. Map doesn't draw after manual command load  
 
 9. Resources aren't allocated correctly at the beginning of the game...  
