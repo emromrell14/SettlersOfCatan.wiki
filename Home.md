@@ -90,7 +90,9 @@ Handlers:
 7. Unable to play Road Building with only one road left (**found error. Need to chat with team L:585 C:Player**)  
 8. Map doesn't draw after manual command load  
 
-9. Resources aren't allocated correctly at the beginning of the game...  
+**Errors that Eric found:**
+1. Resources aren't allocated correctly at the beginning of the game...  
+2. Players don't have to wait while other players place their settlements...  
 
 
 
