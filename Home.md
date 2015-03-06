@@ -83,7 +83,7 @@ Handlers:
 **Errors to fix:**  
 1. Shows join modal after game is joined  
 2. Clicking on OK when you win a game doesn't do anything (**not an error**)  
-3. I can send a trade offer without offering resources  
+3. I can send a trade offer without offering resources (**Recreated error. Looking into the code**)  
 4. No waiting screen for when others are discarding a card  
 5. Send and receive for trade are backwards  
 6. I can multiply obtain unlimited resources with domestic trade  
