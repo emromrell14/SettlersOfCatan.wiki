@@ -90,6 +90,8 @@ Handlers:
 7. Unable to play Road Building with only one road left  
 8. Map doesn't draw after manual command load  
 
+9. Resources aren't allocated correctly at the beginning of the game...  
+
 
 
 **client.communication - ERIC SEAMAN**
