@@ -220,6 +220,7 @@ Handlers:
 15. Issue playing second road on road building (because it's not attached to your roads)  
 16. Need to disable dev card button when bank is out of dev cards  
 17. DONE - domestic trade resource distribution in backwards
+18. Can play a dev card when its not your turn
 
 
 Phase 4:
