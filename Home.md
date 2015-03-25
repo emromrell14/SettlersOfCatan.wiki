@@ -203,11 +203,13 @@ Handlers:
 
 ## **Phase 3:**
 
-1. Rolled a 7 on first turn, never gets our of discard phase  
+1. Rolled a 7 on first turn, never gets our of discard phase(done)  
 2. Get resources after setup phase  
-3. Rolling - canRollDice throws an exception  
+3. Rolling - canRollDice throws an exception(done)  
 4. commandsHandler needs to be coded  
 5. resetHandler  
+6. saveHandler  
+7. loadHandler  
 
 
 
