@@ -216,7 +216,7 @@ Handlers:
 11. Clicking "no thanks" on domestic trade doesn't end the trade  
 12. Can't choose white, even if nobody is white  
 13. Maritime trade doesn't remove cards. (done)  
-14. Can't click on DevCards when no available dev cards to play  
+14. Can't click on DevCards when no available dev cards to play(done)  
 15. Issue playing second road on road building (because it's not attached to your roads)  
 16. Need to disable dev card button when bank is out of dev cards  
 
