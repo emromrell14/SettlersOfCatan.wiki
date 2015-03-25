@@ -215,7 +215,7 @@ Handlers:
 10. Domestic trade broken (says can't accept when you really can)
 11. Clicking "no thanks" on domestic trade doesn't end the trade  
 12. Can't choose white, even if nobody is white  
-
+13. Maritime trade doesn't remove cards. (done)  
 
 
 Phase 4:
