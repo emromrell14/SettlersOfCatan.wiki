@@ -216,6 +216,7 @@ Handlers:
 11. Clicking "no thanks" on domestic trade doesn't end the trade  
 12. Can't choose white, even if nobody is white  
 13. Maritime trade doesn't remove cards. (done)  
+14. Can't click on DevCards when no available dev cards to play  
 
 
 Phase 4:
