@@ -218,6 +218,7 @@ Handlers:
 13. Maritime trade doesn't remove cards. (done)  
 14. Can't click on DevCards when no available dev cards to play  
 15. Issue playing second road on road building (because it's not attached to your roads)  
+16. Need to disable dev card button when bank is out of dev cards  
 
 
 Phase 4:
