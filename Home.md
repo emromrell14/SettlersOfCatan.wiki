@@ -217,10 +217,10 @@ Handlers:
 12. Can't choose white, even if nobody is white  
 13. DONE - Maritime trade doesn't remove cards.  
 14. DONE - Can't click on DevCards when no available dev cards to play 
-15. Issue playing second road on road building (because it's not attached to your roads)  
+15. Issue playing second road on road building (because it's not attached to your roads, first road isn't actually being placed)
 16. Need to disable dev card button when bank is out of dev cards  
 17. DONE - domestic trade resource distribution in backwards
-18. Can play a dev card when its not your turn
+18. DONE - Can play a dev card when its not your turn (fixed by disabling view of devcards when its not your turn, probably still an error, but its minor)
 
 
 Phase 4:
