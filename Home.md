@@ -208,8 +208,8 @@ Handlers:
 3. Rolling - canRollDice throws an exception(done)  
 4. commandsHandler needs to be coded  
 5. resetHandler  
-6. saveHandler  
-7. loadHandler  
+6. saveHandler (done)  
+7. loadHandler (done)  
 8. rejoining a game the color that you choose keeps resetting.  
 9. Can play multiple dev cards in one turn (fixed?)  
 10. Domestic trade broken (says can't accept when you really can)
