@@ -210,7 +210,7 @@ Handlers:
 5. resetHandler  
 6. saveHandler  
 7. loadHandler  
-
+8. rejoining a game the color that you choose keeps resetting.
 
 
 Phase 4:
