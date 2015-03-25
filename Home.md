@@ -210,7 +210,10 @@ Handlers:
 5. resetHandler  
 6. saveHandler  
 7. loadHandler  
-8. rejoining a game the color that you choose keeps resetting.
+8. rejoining a game the color that you choose keeps resetting.  
+9. Can play multiple dev cards in one turn (fixed?)  
+10. Domestic trade broken (says can't accept when you really can)
+
 
 
 Phase 4:
