@@ -214,6 +214,7 @@ Handlers:
 9. Can play multiple dev cards in one turn (fixed?)  
 10. Domestic trade broken (says can't accept when you really can)
 11. Clicking "no thanks" on domestic trade doesn't end the trade  
+12. Can't choose white, even if nobody is white  
 
 
 
