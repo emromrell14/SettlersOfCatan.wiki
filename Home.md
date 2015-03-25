@@ -208,7 +208,6 @@ Handlers:
 3. Rolling - canRollDice throws an exception  
 4. commandsHandler needs to be coded  
 5. resetHandler  
-6. start a game with 4 players (pass the setup phase and go a round or 2), before a client rolls, restart the client, rejoin the game, and try to roll. (the games list modal keeps appearing)  
 
 
 
