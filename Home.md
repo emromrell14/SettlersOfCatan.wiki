@@ -203,20 +203,20 @@ Handlers:
 
 ## **Phase 3:**
 
-1. Rolled a 7 on first turn, never gets our of discard phase(done)  
-2. Get resources after setup phase(done)  
-3. Rolling - canRollDice throws an exception(done)  
+1. DONE - Rolled a 7 on first turn, never gets our of discard phase  
+2. DONE - Get resources after setup phase 
+3. DONE - Rolling - canRollDice throws an exception
 4. commandsHandler needs to be coded  
 5. resetHandler  
-6. saveHandler (done)  
-7. loadHandler (done)  
+6. DONE - saveHandler  
+7. DONE - loadHandler
 8. rejoining a game the color that you choose keeps resetting.  
 9. Can play multiple dev cards in one turn (fixed?)  
 10. Domestic trade broken (says can't accept when you really can)
 11. Clicking "no thanks" on domestic trade doesn't end the trade  
 12. Can't choose white, even if nobody is white  
-13. Maritime trade doesn't remove cards. (done)  
-14. Can't click on DevCards when no available dev cards to play(done)  
+13. DONE - Maritime trade doesn't remove cards.  
+14. DONE - Can't click on DevCards when no available dev cards to play 
 15. Issue playing second road on road building (because it's not attached to your roads)  
 16. Need to disable dev card button when bank is out of dev cards  
 
