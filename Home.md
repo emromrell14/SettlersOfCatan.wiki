@@ -206,7 +206,7 @@ Handlers:
 1. DONE - Rolled a 7 on first turn, never gets our of discard phase  
 2. DONE - Get resources after setup phase 
 3. DONE - Rolling - canRollDice throws an exception
-4. commandsHandler needs to be coded  
+4. DONE - commandsHandler needs to be coded  
 5. resetHandler  
 6. DONE - saveHandler  
 7. DONE - loadHandler
