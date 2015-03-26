@@ -207,7 +207,7 @@ Handlers:
 2. DONE - Get resources after setup phase 
 3. DONE - Rolling - canRollDice throws an exception
 4. DONE - commandsHandler needs to be coded  
-5. resetHandler  
+5. DONE - resetHandler  
 6. DONE - saveHandler  
 7. DONE - loadHandler
 8. rejoining a game the color that you choose keeps resetting.  
