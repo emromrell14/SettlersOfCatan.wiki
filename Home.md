@@ -211,7 +211,7 @@ Handlers:
 6. DONE - saveHandler  
 7. DONE - loadHandler
 8. rejoining a game the color that you choose keeps resetting.  
-9. Can play multiple dev cards in one turn (fixed?)  
+9. Can play multiple dev cards in one turn (fixed but the buttons don't disable which is actually a client bug)  
 10. Domestic trade broken (says can't accept when you really can)
 11. DONE - Clicking "no thanks" on domestic trade doesn't end the trade  
 12. Can't choose white, even if nobody is white  
