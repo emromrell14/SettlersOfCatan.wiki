@@ -212,7 +212,7 @@ Handlers:
 7. DONE - loadHandler
 8. rejoining a game the color that you choose keeps resetting.  
 9. DONE - Can play multiple dev cards in one turn (fixed but the buttons don't disable which is actually a client bug)  
-10. Domestic trade broken (shouldn't allow ok if you don't have enough resources)
+10. DONE - Domestic trade broken (shouldn't allow ok if you don't have enough resources)
 11. DONE - Clicking "no thanks" on domestic trade doesn't end the trade  
 12. DONE - Can't choose white, even if nobody is white  (done or at least can't replicate)
 13. DONE - Maritime trade doesn't remove cards.  
