@@ -214,7 +214,7 @@ Handlers:
 9. Can play multiple dev cards in one turn (fixed but the buttons don't disable which is actually a client bug)  
 10. Domestic trade broken (says can't accept when you really can)
 11. DONE - Clicking "no thanks" on domestic trade doesn't end the trade  
-12. Can't choose white, even if nobody is white  
+12. DONE - Can't choose white, even if nobody is white  (done or at least can't replicate)
 13. DONE - Maritime trade doesn't remove cards.  
 14. DONE - Can't click on DevCards when no available dev cards to play 
 15. Issue playing second road on road building (because it's not attached to your roads, first road isn't actually being placed)
