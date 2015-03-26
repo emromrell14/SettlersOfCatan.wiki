@@ -211,13 +211,13 @@ Handlers:
 6. DONE - saveHandler  
 7. DONE - loadHandler
 8. rejoining a game the color that you choose keeps resetting.  
-9. Can play multiple dev cards in one turn (fixed but the buttons don't disable which is actually a client bug)  
+9. DONE - Can play multiple dev cards in one turn (fixed but the buttons don't disable which is actually a client bug)  
 10. Domestic trade broken (says can't accept when you really can)
 11. DONE - Clicking "no thanks" on domestic trade doesn't end the trade  
 12. DONE - Can't choose white, even if nobody is white  (done or at least can't replicate)
 13. DONE - Maritime trade doesn't remove cards.  
 14. DONE - Can't click on DevCards when no available dev cards to play 
-15. Issue playing second road on road building (because it's not attached to your roads, first road isn't actually being placed)
+15. DONE - Issue playing second road on road building (because it's not attached to your roads, first road isn't actually being placed)
 16. Need to disable dev card button when bank is out of dev cards  
 17. DONE - domestic trade resource distribution in backwards
 18. DONE - Can play a dev card when its not your turn (fixed by disabling view of devcards when its not your turn, probably still an error, but its minor)
